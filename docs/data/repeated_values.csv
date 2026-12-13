@@ -1,0 +1,87 @@
+family,entity,measure,as_of,value,previous_as_of,source_report
+mobile_money,Airtel Money,agents,2014-06-30,10990,2014-03-31,ca_2014-15_Q4.pdf
+mobile_money,T-Kash,agents,2014-06-30,9231,2014-03-31,ca_2014-15_Q4.pdf
+mobile_money,yuCash,agents,2014-06-30,1070,2014-03-31,ca_2014-15_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2014-09-30,1596,2014-06-30,ca_2014-15_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2014-09-30,503556,2014-06-30,ca_2014-15_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2014-12-31,1596,2014-09-30,ca_2014-15_Q3.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2014-12-31,503556,2014-09-30,ca_2014-15_Q3.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2015-03-31,1596,2014-12-31,ca_2014-15_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2015-03-31,503556,2014-12-31,ca_2014-15_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2015-06-30,1596,2015-03-31,ca_2015-16_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2015-06-30,503556,2015-03-31,ca_2015-16_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2015-09-30,1596,2015-06-30,ca_2015-16_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2015-09-30,503556,2015-06-30,ca_2015-16_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2015-12-31,1596,2015-09-30,ca_2015-16_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2015-12-31,503556,2015-09-30,ca_2015-16_Q2.pdf
+mobile_money,T-Kash,agents,2015-12-31,16734,2015-09-30,ca_2015-16_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2016-03-31,1596,2015-12-31,ca_2015-16_Q3.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2016-03-31,503556,2015-12-31,ca_2015-16_Q3.pdf
+mobile_money,Airtel Money,p2p_value,2016-06-30,5983016437,2016-03-31,ca_2015-16_Q4.pdf
+mobile_money,MobiKash,p2p_value,2016-06-30,118753106,2016-03-31,ca_2015-16_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2016-06-30,1596,2016-03-31,ca_2015-16_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2016-06-30,503556,2016-03-31,ca_2015-16_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2016-09-30,1596,2016-06-30,ca_2016-17_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2016-09-30,503556,2016-06-30,ca_2016-17_Q1.pdf
+mobile_money,MobiKash,agents,2016-12-31,16749,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,mcommerce_value,2016-12-31,9227168,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,mcommerce_volume,2016-12-31,6430,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,p2p_value,2016-12-31,22876608,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,subscriptions,2016-12-31,1772696,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,transactions_value,2016-12-31,127032829,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,MobiKash,transactions_volume,2016-12-31,815881,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2016-12-31,1596,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2016-12-31,503556,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,T-Kash,transactions_volume,2016-12-31,31000,2016-09-30,ca_2016-17_Q2.pdf
+mobile_money,Airtel Money,p2p_value,2017-03-31,2614634646,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,agents,2017-03-31,16749,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,mcommerce_value,2017-03-31,9227168,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,mcommerce_volume,2017-03-31,6430,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,p2p_value,2017-03-31,22876608,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,subscriptions,2017-03-31,1772696,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,transactions_value,2017-03-31,127032829,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,transactions_volume,2017-03-31,815881,2016-12-31,ca_2016-17_Q3.pdf
+mobile_money,MobiKash,agents,2017-06-30,16749,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,mcommerce_value,2017-06-30,9227168,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,mcommerce_volume,2017-06-30,6430,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,p2p_value,2017-06-30,22876608,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,subscriptions,2017-06-30,1772696,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,transactions_value,2017-06-30,127032829,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,transactions_volume,2017-06-30,815881,2017-03-31,ca_2016-17_Q4.pdf
+mobile_money,MobiKash,agents,2017-09-30,16749,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,mcommerce_value,2017-09-30,9227168,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,mcommerce_volume,2017-09-30,6430,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,p2p_value,2017-09-30,22876608,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,subscriptions,2017-09-30,1772696,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,transactions_value,2017-09-30,127032829,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,transactions_volume,2017-09-30,815881,2017-06-30,ca_2017-18_Q1.pdf
+mobile_money,MobiKash,agents,2017-12-31,16749,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,mcommerce_value,2017-12-31,9227168,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,mcommerce_volume,2017-12-31,6430,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,p2p_value,2017-12-31,22876608,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,subscriptions,2017-12-31,1772696,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,transactions_value,2017-12-31,127032829,2017-09-30,ca_2017-18_Q2.pdf
+mobile_money,MobiKash,transactions_volume,2017-12-31,815881,2017-09-30,ca_2017-18_Q2.pdf
+subscriptions,Mobile Pay,prepaid,2018-06-30,90062,2018-03-31,ca_2018-19_Q1.pdf
+subscriptions,Mobile Pay,total,2018-06-30,90062,2018-03-31,ca_2018-19_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2018-06-30,6127,2018-03-31,ca_2017-18_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),p2p_value,2018-06-30,766532592,2018-03-31,ca_2017-18_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2018-06-30,90442,2018-03-31,ca_2017-18_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),transactions_value,2018-06-30,971850414,2018-03-31,ca_2017-18_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),transactions_volume,2018-06-30,404020,2018-03-31,ca_2017-18_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2019-06-30,6976,2019-03-31,ca_2018-19_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),p2p_value,2019-06-30,834197180,2019-03-31,ca_2018-19_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2019-06-30,94416,2019-03-31,ca_2018-19_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),transactions_value,2019-06-30,1403208969,2019-03-31,ca_2018-19_Q4.pdf
+mobile_money,Tangaza (Mobile Pay),transactions_volume,2019-06-30,367409,2019-03-31,ca_2018-19_Q4.pdf
+subscriptions,Mobile Pay,prepaid,2019-09-30,94825,2019-06-30,ca_2019-20_Q2.pdf
+subscriptions,Mobile Pay,total,2019-09-30,94825,2019-06-30,ca_2019-20_Q2.pdf
+mobile_money,Tangaza (Mobile Pay),agents,2019-09-30,6976,2019-06-30,ca_2019-20_Q1.pdf
+mobile_money,Tangaza (Mobile Pay),subscriptions,2019-09-30,94416,2019-06-30,ca_2019-20_Q1.pdf
+mobile_money,T-Kash,agents,2022-03-31,8349,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,b2c_value,2022-03-31,148549893,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,c2b_value,2022-03-31,86299577,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,c2g_value,2022-03-31,61860,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,deposits_value,2022-03-31,84936063,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,p2p_value,2022-03-31,169237668,2021-12-31,ca_2021-22_Q3.pdf
+mobile_money,T-Kash,p2p_volume,2022-03-31,637117,2021-12-31,ca_2021-22_Q3.pdf

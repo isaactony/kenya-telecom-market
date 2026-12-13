@@ -1,0 +1,8 @@
+check_name,report,as_of,family,measure,explanation
+operators_add_up_to_total,ca_2014-15_Q2.pdf,2014-09-30,mobile_money,agents,"The total (114,988) leaves out Tangaza's 1,596 agents. The providers listed add up to 116,584."
+operators_add_up_to_total,ca_2015-16_Q4.pdf,2016-06-30,mobile_money,p2p_value,"Airtel Money's P2P figure is marked provisional and is exactly the previous quarter's number (KSh 5,983,016,437). The total leaves it out."
+operators_add_up_to_total,ca_2016-17_Q1.pdf,2016-09-30,subscriptions,prepaid,"The total row's prepaid figure (38,682,045) is a typo. The operators add up to 37,256,661, the next report restates the quarter as 37,256,661, and the row's own total (38,596,928) only works with that figure."
+operators_add_up_to_total,ca_2020-21_Q4.pdf,2021-06-30,mobile_money,agents,"The total column repeats M-Pesa's agent count (283,357). Adding Airtel Money and T-Kash gives 312,402."
+operators_add_up_to_total,ca_2020-21_Q4.pdf,2021-06-30,mobile_money,b2c_value,"The total is the providers' sum with two digits transposed: KSh 721,923,115,562 printed for 712,923,115,062."
+chart_value_found_by_ocr,ca_2022-23_Q2.pdf,2022-12-31,broadband,Finserve,"The OCR reads the edge of the bar as a leading 1 and returns 10.6 for the 0.6 printed next to it (and 10.8 for Jamii's 0.8). The five shares add up to 99.9."
+chart_value_found_by_ocr,ca_2023-24_Q1.pdf,2023-09-30,mobile_money,M-Pesa,"The label is small text inside a ring chart and the OCR does not pick it up at any size or angle. Checked by eye on a 3x enlargement: 97.0, with Airtel Money 2.9 and T-Kash 0.1."

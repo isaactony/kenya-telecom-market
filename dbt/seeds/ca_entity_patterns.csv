@@ -1,0 +1,18 @@
+family,priority,pattern,entity
+subscriptions,1,^\s*total,Total
+subscriptions,2,safaricom,Safaricom
+subscriptions,3,airtel|zain|celtel,Airtel
+subscriptions,4,essar|yu ?mobile|\myu\M,Essar (yu)
+subscriptions,5,telkom|orange,Telkom
+subscriptions,6,finserve|equitel,Finserve (Equitel)
+subscriptions,7,sema,Sema Mobile
+subscriptions,8,mobile ?pay|tangaza,Mobile Pay
+subscriptions,9,jamii,Jamii Telecom
+mobile_money,1,^\s*total,Total
+mobile_money,2,m-?pesa|safaricom,M-Pesa
+mobile_money,3,airtel,Airtel Money
+mobile_money,4,orange|t-?kash|t-?cash|telkom,T-Kash
+mobile_money,5,equitel|finserve,Equitel Money
+mobile_money,6,mobikash,MobiKash
+mobile_money,7,tangaza|mobile ?pay,Tangaza (Mobile Pay)
+mobile_money,8,essar|\myu\M|yucash,yuCash

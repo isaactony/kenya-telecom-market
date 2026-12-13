@@ -1,0 +1,23 @@
+family,priority,pattern,measure
+subscriptions,1,pre-?\s*paid,prepaid
+subscriptions,2,post-?\s*paid,postpaid
+subscriptions,3,subscri|total,total
+mobile_money,1,agent,agents
+mobile_money,2,subscri,subscriptions
+mobile_money,3,deposit,deposits_value
+mobile_money,4,volume\s+of\s+p2p,p2p_volume
+mobile_money,5,p2p,p2p_value
+mobile_money,6,c2b,c2b_value
+mobile_money,7,b2c,b2c_value
+mobile_money,8,b2b,b2b_value
+mobile_money,9,g2c,g2c_value
+mobile_money,10,c2g,c2g_value
+summary,1,total mobile \(sim\) subscriptions,sim_subscriptions
+summary,2,machine-to-machine,m2m_subscriptions
+summary,3,agents,mobile_money_agents
+summary,4,mobile money subscriptions|^transfer services$,mobile_money_subscriptions
+summary,5,mobile data subscriptions,mobile_data_subscriptions
+summary,6,mobile broadband subscriptions,mobile_broadband_subscriptions
+summary,7,feature phones,feature_phones
+summary,8,smart ?phones,smartphones
+summary,13,total population,population

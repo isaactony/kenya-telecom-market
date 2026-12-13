@@ -1,0 +1,69 @@
+version: 2
+
+models:
+  - name: mart_market_shares
+    description: Market shares by quarter for SIM, mobile money and mobile broadband subscriptions.
+    columns:
+      - name: share_pct
+        tests:
+          - not_null
+    tests:
+      - unique_combination:
+          arguments:
+            columns: [as_of, market, entity]
+
+  - name: mart_market_concentration
+    description: Herfindahl-Hirschman index and leader's share by market and quarter.
+
+  - name: mart_market_totals
+    description: Market-wide totals by quarter (SIM and mobile money subscriptions, agents, data, devices).
+    columns:
+      - name: as_of
+        tests: [unique, not_null]
+
+  - name: mart_mobile_money_providers
+    description: Mobile money subscriptions, agents and transfer values by provider and quarter.
+    tests:
+      - unique_combination:
+          arguments:
+            columns: [as_of, provider]
+
+  - name: mart_value_per_user
+    description: Person-to-person transfers per mobile money subscription, nominal and in June 2022 shillings.
+    tests:
+      - unique_combination:
+          arguments:
+            columns: [as_of, provider]
+
+  - name: mart_implied_subscriptions
+    description: Subscriptions per operator and provider, reported up to 2022 and share x total after.
+    tests:
+      - unique_combination:
+          arguments:
+            columns: [as_of, market, entity]
+
+  - name: mart_restatements
+    description: Quarters printed in more than one report, with the first and the last figure given.
+
+  - name: mart_repeated_values
+    description: Provider figures identical to the unit to the quarter before.
+
+  - name: mart_repeated_charts
+    description: Market share charts that repeat the previous report's chart value for value.
+
+  - name: mart_checks
+    description: Every check on the Authority's figures and on the chart transcriptions, with its status.
+    columns:
+      - name: status
+        tests:
+          - accepted_values:
+              arguments:
+                values: [pass, explained]
+
+seeds:
+  - name: ca_chart_shares
+    description: Market shares read by eye from the charts in the 2022/23 to 2025/26 reports.
+    tests:
+      - dbt_utils_free_row_count:
+          arguments:
+            expected: 203

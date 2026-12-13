@@ -1,0 +1,355 @@
+# The Metabase layer as code. Deployed by `python -I metabase/deploy.py --prune` after `metabase/connect.py`.
+#
+# Shorthand the deployer expands:
+#   "@column"          → a field ref on the question's model, typed from that model's columns
+#   "@column|quarter"  → the same with a temporal unit
+#   "metric:Name"      → one of the metrics below
+#   source: model:Name → built on that model in Metabase's visual editor
+# Questions with `sql:` are native SQL against the marts schema.
+
+collection: Kenya telecom market
+
+models:
+  - name: Subscriptions by operator
+    description: >-
+      SIM and mobile money subscriptions for each operator or provider and quarter. Reported in the Communications
+      Authority's tables up to 2022, and share on the Authority's charts times the market total after that.
+    sql: |
+      select as_of, case market when 'sim' then 'SIMs' else 'Mobile money' end as market, entity, share_pct / 100 as share,
+             subscriptions, market_total, method
+      from marts.mart_implied_subscriptions
+    columns:
+      as_of:         {type: Date, name: Quarter ending}
+      market:        {type: Text, name: Market, semantic: Category}
+      entity:        {type: Text, name: Operator or provider, semantic: Category}
+      share:         {type: Decimal, name: Share, settings: {number_style: percent, decimals: 1}}
+      subscriptions: {type: Decimal, name: Subscriptions, settings: {decimals: 0}}
+      market_total:  {type: Decimal, name: Market total, settings: {decimals: 0}}
+      method:        {type: Text, name: Method, semantic: Category}
+
+  - name: Checks
+    description: Every check run on the Authority's figures and on my reading of its charts, with the reason for each failure.
+    sql: select check_name, report, as_of, subject, detail, status, explanation from marts.mart_checks
+    columns:
+      check_name:  {type: Text, name: Check, semantic: Category}
+      report:      {type: Text, name: Report}
+      as_of:       {type: Date, name: Quarter ending}
+      subject:     {type: Text, name: Subject}
+      detail:      {type: Text, name: Detail}
+      status:      {type: Text, name: Status, semantic: Category}
+      explanation: {type: Text, name: Why}
+
+metrics:
+  - name: Subscriptions
+    model: Subscriptions by operator
+    description: Subscriptions summed over operators or providers. Filter to one market before adding up.
+    aggregation: [sum, "@subscriptions"]
+
+dashboards:
+
+  # -------------------------------------------------------------------------------------------
+  - name: Market overview
+    description: Who holds Kenya's SIM, mobile money and mobile broadband subscriptions, and how concentrated each market is.
+    cards:
+      - name: M-Pesa share of mobile money, June 2026
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: |
+          select share_pct / 100 as "Share" from marts.mart_market_shares
+          where market = 'mobile_money' and entity = 'M-Pesa' and as_of = (select max(as_of) from marts.mart_market_shares)
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Airtel Money subscriptions, June 2026
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: |
+          select subscriptions as "Subscriptions" from marts.mart_implied_subscriptions
+          where market = 'mobile_money' and entity = 'Airtel Money' and as_of = (select max(as_of) from marts.mart_implied_subscriptions)
+        viz: {scalar.compact_primary_number: true}
+      - name: Mobile money subscriptions, June 2026
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select mobile_money_subscriptions as "Subscriptions" from marts.mart_market_totals order by as_of desc limit 1
+        viz: {scalar.compact_primary_number: true}
+      - name: Safaricom share of SIMs, June 2026
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: |
+          select share_pct / 100 as "Share" from marts.mart_market_shares
+          where market = 'sim' and entity = 'Safaricom' and as_of = (select max(as_of) from marts.mart_market_shares)
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Mobile money share, M-Pesa and Airtel Money
+        display: line
+        layout: [0, 3, 14, 9]
+        sql: |
+          select as_of as "Quarter", max(share_pct) filter (where entity = 'M-Pesa') as "M-Pesa",
+                 max(share_pct) filter (where entity = 'Airtel Money') as "Airtel Money"
+          from marts.mart_market_shares where market = 'mobile_money' group by 1 order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["M-Pesa", "Airtel Money"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "% of subscriptions"
+          graph.y_axis.max: 100
+          graph.y_axis.auto_range: false
+          series_settings:
+            M-Pesa: {color: "#2370cd"}
+            Airtel Money: {color: "#f47230"}
+      - name: Market concentration (HHI)
+        display: line
+        layout: [14, 3, 10, 9]
+        sql: |
+          select as_of as "Quarter", max(hhi) filter (where market = 'sim') as "SIMs",
+                 max(hhi) filter (where market = 'mobile_money') as "Mobile money",
+                 max(hhi) filter (where market = 'broadband') as "Mobile broadband"
+          from marts.mart_market_concentration group by 1 order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["SIMs", "Mobile money", "Mobile broadband"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "HHI"
+          series_settings:
+            SIMs: {color: "#2370cd"}
+            Mobile money: {color: "#f47230"}
+            Mobile broadband: {color: "#84b9f3"}
+      - name: SIM share by operator
+        display: area
+        layout: [0, 12, 14, 9]
+        sql: |
+          select as_of as "Quarter",
+                 case when entity in ('Safaricom', 'Airtel', 'Telkom') then entity else 'Others' end as "Operator",
+                 sum(share_pct) as "Share"
+          from marts.mart_market_shares where market = 'sim' group by 1, 2 order by 1
+        viz:
+          graph.dimensions: ["Quarter", "Operator"]
+          graph.metrics: ["Share"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "% of SIMs"
+          graph.y_axis.max: 100
+          graph.y_axis.auto_range: false
+          series_settings:
+            Safaricom: {color: "#2370cd"}
+            Airtel: {color: "#f47230"}
+            Telkom: {color: "#84b9f3"}
+            Others: {color: "#c9c9c6"}
+      - name: Share by market, June 2026
+        display: table
+        layout: [14, 12, 10, 9]
+        sql: |
+          select entity as "Operator",
+                 max(share_pct) filter (where market = 'sim') as "SIMs %",
+                 max(share_pct) filter (where market = 'mobile_money') as "Mobile money %",
+                 max(share_pct) filter (where market = 'broadband') as "Broadband %"
+          from (select case entity when 'M-Pesa' then 'Safaricom' when 'Airtel Money' then 'Airtel'
+                                   when 'T-Kash' then 'Telkom' else entity end as entity, market, share_pct
+                from marts.mart_market_shares where as_of = '2026-06-30') s
+          group by 1 order by 2 desc nulls last
+        heatmap_columns: ["SIMs %", "Mobile money %", "Broadband %"]
+      - name: Smartphones and feature phones
+        display: line
+        layout: [0, 21, 12, 8]
+        sql: |
+          select as_of as "Quarter", smartphones as "Smartphones", feature_phones as "Feature phones"
+          from marts.mart_market_totals where smartphones is not null order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Smartphones", "Feature phones"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Smartphones: {color: "#2370cd"}
+            Feature phones: {color: "#c9c9c6"}
+      - name: SIM, data and mobile money subscriptions
+        display: line
+        layout: [12, 21, 12, 8]
+        sql: |
+          select as_of as "Quarter", sim_subscriptions as "SIMs", mobile_data_subscriptions as "Mobile data",
+                 mobile_money_subscriptions as "Mobile money"
+          from marts.mart_market_totals where as_of >= '2010-01-01' order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["SIMs", "Mobile data", "Mobile money"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            SIMs: {color: "#2370cd"}
+            Mobile data: {color: "#84b9f3"}
+            Mobile money: {color: "#f47230"}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Mobile money providers
+    description: Subscriptions, shares and agents for each mobile money provider, quarter by quarter.
+    parameters:
+      - {name: Provider, slug: provider, type: string/=, field: entity, model: Subscriptions by operator}
+    cards:
+      - name: Mobile money subscriptions by provider since 2022
+        source: model:Subscriptions by operator
+        display: bar
+        layout: [0, 0, 14, 9]
+        query:
+          aggregation: ["metric:Subscriptions"]
+          breakout: ["@as_of|quarter", "@entity"]
+          filter: ["and", ["=", "@market", "Mobile money"], [">=", "@as_of", "2022-07-01"]]
+        viz:
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            M-Pesa: {color: "#2370cd"}
+            Airtel Money: {color: "#f47230"}
+            T-Kash: {color: "#c9c9c6"}
+      - name: New subscriptions, December 2023 to June 2026
+        display: row
+        layout: [14, 0, 10, 9]
+        sql: |
+          select entity as "Provider",
+                 max(subscriptions) filter (where as_of = '2026-06-30') - max(subscriptions) filter (where as_of = '2023-12-31') as "Added"
+          from marts.mart_implied_subscriptions where market = 'mobile_money' and as_of in ('2023-12-31', '2026-06-30')
+          group by 1 having count(*) = 2 order by 2 desc
+        viz: {graph.dimensions: ["Provider"], graph.metrics: ["Added"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {Added: {color: "#f47230"}}}
+      - name: Airtel Money share, quarterly change in points
+        display: bar
+        layout: [0, 9, 12, 8]
+        sql: |
+          select to_char(as_of, 'Mon YYYY') as "Quarter", change as "Change"
+          from (select as_of, share_pct - lag(share_pct) over (order by as_of) as change
+                from marts.mart_market_shares where market = 'mobile_money' and entity = 'Airtel Money' and as_of >= '2023-09-30') c
+          where change is not null order by as_of
+        viz: {graph.dimensions: ["Quarter"], graph.metrics: ["Change"], graph.x_axis.title_text: "", graph.y_axis.title_text: "Points",
+              series_settings: {Change: {color: "#f47230"}}}
+      - name: Mobile money agents
+        display: area
+        layout: [12, 9, 12, 8]
+        sql: |
+          select as_of as "Quarter", mobile_money_agents as "Agents",
+                 round(mobile_money_subscriptions / mobile_money_agents) as "Subscriptions per agent"
+          from marts.mart_market_totals where mobile_money_agents is not null order by 1
+        viz: {graph.dimensions: ["Quarter"], graph.metrics: ["Agents"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              series_settings: {Agents: {color: "#2370cd"}}}
+      - name: Provider figures by quarter
+        source: model:Subscriptions by operator
+        display: table
+        layout: [0, 17, 24, 10]
+        query:
+          fields: ["@as_of", "@entity", "@share", "@subscriptions", "@market_total", "@method"]
+          filter: ["=", "@market", "Mobile money"]
+          order-by: [["desc", "@as_of"], ["desc", "@subscriptions"]]
+      - name: Subscriptions, agents and transfers by provider, 2013 to 2022
+        display: table
+        layout: [0, 27, 24, 9]
+        sql: |
+          select as_of as "Quarter", provider as "Provider", subscriptions as "Subscriptions", agents as "Agents",
+                 round(p2p_value / 1e9, 2) as "P2P, KSh bn", subscription_definition as "Counted as"
+          from marts.mart_mobile_money_providers where as_of < '2022-07-01' order by as_of desc, subscriptions desc nulls last
+
+  # -------------------------------------------------------------------------------------------
+  - name: Money sent per user
+    description: Person-to-person transfers per mobile money subscription, in shillings of the day and in June 2022 shillings.
+    cards:
+      - name: M-Pesa P2P per subscription, December 2015, real
+        display: scalar
+        layout: [0, 0, 8, 3]
+        sql: select round(p2p_per_subscription_real) as "KSh" from marts.mart_value_per_user where provider = 'M-Pesa' order by as_of limit 1
+      - name: M-Pesa P2P per subscription, September 2021, real
+        display: scalar
+        layout: [8, 0, 8, 3]
+        sql: select round(p2p_per_subscription_real) as "KSh" from marts.mart_value_per_user where provider = 'M-Pesa' order by as_of desc limit 1
+      - name: P2P transfers, all providers, quarter to June 2022
+        display: scalar
+        layout: [16, 0, 8, 3]
+        sql: select round(p2p_value / 1e9) || ' bn' as "KSh" from marts.mart_value_per_user where provider = 'All providers' order by as_of desc limit 1
+      - name: P2P per subscription in June 2022 shillings
+        display: line
+        layout: [0, 3, 16, 10]
+        sql: |
+          select as_of as "Quarter",
+                 round(max(p2p_per_subscription_real) filter (where provider = 'M-Pesa')) as "M-Pesa",
+                 round(max(p2p_per_subscription_real) filter (where provider = 'All providers')) as "All providers",
+                 round(max(p2p_per_subscription) filter (where provider = 'All providers')) as "All providers, nominal"
+          from marts.mart_value_per_user group by 1 order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["M-Pesa", "All providers", "All providers, nominal"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh per quarter"
+          series_settings:
+            M-Pesa: {color: "#2370cd"}
+            All providers: {color: "#84b9f3"}
+            All providers, nominal: {color: "#c9c9c6"}
+      - name: Where the growth in real transfers came from
+        display: line
+        layout: [16, 3, 8, 10]
+        sql: |
+          with v as (select * from marts.mart_value_per_user where provider = 'All providers'),
+          b as (select * from v order by as_of limit 1)
+          select v.as_of as "Quarter", round(100 * v.p2p_value_real / b.p2p_value_real) as "Value sent, real",
+                 round(100 * v.subscriptions / b.subscriptions) as "Subscriptions",
+                 round(100 * v.p2p_per_subscription_real / b.p2p_per_subscription_real) as "Per subscription, real"
+          from v, b order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Value sent, real", "Subscriptions", "Per subscription, real"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "December 2015 = 100"
+          series_settings:
+            Value sent, real: {color: "#2370cd"}
+            Subscriptions: {color: "#84b9f3"}
+            Per subscription, real: {color: "#f47230"}
+      - name: P2P transfers by quarter
+        display: table
+        layout: [0, 13, 24, 9]
+        sql: |
+          select as_of as "Quarter", provider as "Provider", round(p2p_value / 1e9, 1) as "P2P, KSh bn",
+                 subscriptions as "Subscriptions", round(p2p_per_subscription) as "Per subscription, KSh",
+                 round(cpi_index, 1) as "CPI, June 2022 = 100", round(p2p_per_subscription_real) as "Per subscription, June 2022 KSh"
+          from marts.mart_value_per_user order by as_of desc, provider
+        heatmap_columns: ["Per subscription, June 2022 KSh"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Checking the CA reports
+    description: Checks on 66 quarterly reports and on my reading of their charts, figures that were revised, and figures carried forward.
+    parameters:
+      - {name: Check, slug: check, type: string/=, field: check_name, model: Checks}
+    cards:
+      - name: Checks by type
+        display: table
+        layout: [0, 0, 12, 6]
+        sql: |
+          select check_name as "Check", count(*) as "Run", count(*) filter (where status = 'pass') as "Passed",
+                 count(*) filter (where status = 'explained') as "Failed, explained",
+                 count(*) filter (where status = 'fail') as "Failed, unexplained"
+          from marts.mart_checks group by 1 order by 2 desc
+      - name: Revisions by size
+        display: bar
+        layout: [12, 0, 12, 6]
+        sql: |
+          select case when abs(change_pct) < 1 then 'under 1%' when abs(change_pct) < 5 then '1 to 5%'
+                      when abs(change_pct) < 50 then '5 to 50%' else '50% or more' end as "Revision",
+                 count(*) as "Figures"
+          from marts.mart_restatements where was_restated group by 1 order by min(abs(change_pct))
+        viz: {graph.dimensions: ["Revision"], graph.metrics: ["Figures"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {Figures: {color: "#2370cd"}}}
+      - name: Failed checks and why
+        source: model:Checks
+        display: table
+        layout: [0, 6, 24, 9]
+        query:
+          fields: ["@check_name", "@report", "@subject", "@detail", "@explanation"]
+          filter: ["!=", "@status", "pass"]
+          order-by: [["asc", "@report"]]
+      - name: Figures revised in a later report
+        display: table
+        layout: [0, 15, 24, 9]
+        sql: |
+          select as_of as "Quarter", entity as "Who", measure as "Measure", first_report as "First printed in",
+                 first_value as "First figure", last_report as "Last printed in", last_value as "Last figure",
+                 round(change_pct, 2) as "Change %"
+          from marts.mart_restatements where was_restated order by abs(change_pct) desc
+      - name: Provider figures identical to the quarter before
+        display: table
+        layout: [0, 24, 24, 9]
+        sql: |
+          select as_of as "Quarter", entity as "Provider", count(*) as "Figures repeated",
+                 string_agg(measure, ', ' order by measure) as "Which"
+          from marts.mart_repeated_values group by 1, 2 order by 1, 2

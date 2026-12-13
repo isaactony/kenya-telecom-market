@@ -1,0 +1,562 @@
+as_of,market,entity,share_pct,source
+2010-03-31,sim,Safaricom,79.4215292554916813,subscriptions table
+2010-03-31,sim,Airtel,9.5798555895025350,subscriptions table
+2010-03-31,sim,Essar (yu),6.8106634573209963,subscriptions table
+2010-03-31,sim,Telkom,4.1879516976847874,subscriptions table
+2010-06-30,sim,Safaricom,80.7213261452781866,subscriptions table
+2010-06-30,sim,Airtel,9.1173283131464190,subscriptions table
+2010-06-30,sim,Essar (yu),7.4162505820280861,subscriptions table
+2010-06-30,sim,Telkom,2.7450949595473084,subscriptions table
+2010-09-30,sim,Safaricom,75.8591261336968497,subscriptions table
+2010-09-30,sim,Airtel,13.5143000248528752,subscriptions table
+2010-09-30,sim,Essar (yu),6.6526916898266780,subscriptions table
+2010-09-30,sim,Telkom,3.9738821516235971,subscriptions table
+2010-12-31,sim,Safaricom,69.8922711465238885,subscriptions table
+2010-12-31,sim,Airtel,15.1885159817470468,subscriptions table
+2010-12-31,sim,Telkom,8.5444804096425428,subscriptions table
+2010-12-31,sim,Essar (yu),6.3747324620865220,subscriptions table
+2011-03-31,sim,Safaricom,68.2182557805092023,subscriptions table
+2011-03-31,sim,Airtel,15.1367277564280328,subscriptions table
+2011-03-31,sim,Telkom,10.3624752395869076,subscriptions table
+2011-03-31,sim,Essar (yu),6.2825412234758573,subscriptions table
+2011-06-30,sim,Safaricom,68.6445619279417438,subscriptions table
+2011-06-30,sim,Airtel,14.2984658719969266,subscriptions table
+2011-06-30,sim,Telkom,10.7952572982473573,subscriptions table
+2011-06-30,sim,Essar (yu),6.2617149018139723,subscriptions table
+2011-09-30,sim,Safaricom,67.7376147149121648,subscriptions table
+2011-09-30,sim,Airtel,15.7476992851950295,subscriptions table
+2011-09-30,sim,Telkom,10.3635095421820990,subscriptions table
+2011-09-30,sim,Essar (yu),6.1511764577107067,subscriptions table
+2011-12-31,sim,Safaricom,66.5506050385867254,subscriptions table
+2011-12-31,sim,Airtel,15.2166904534067102,subscriptions table
+2011-12-31,sim,Telkom,10.2914197049646536,subscriptions table
+2011-12-31,sim,Essar (yu),7.9412848030419108,subscriptions table
+2012-03-31,sim,Safaricom,65.2982650859593719,subscriptions table
+2012-03-31,sim,Airtel,15.3477607511989481,subscriptions table
+2012-03-31,sim,Telkom,10.6100035639891469,subscriptions table
+2012-03-31,sim,Essar (yu),8.7439705988525331,subscriptions table
+2012-06-30,sim,Safaricom,63.9891596390572822,subscriptions table
+2012-06-30,sim,Airtel,16.5437409452824638,subscriptions table
+2012-06-30,sim,Telkom,10.5130958068525331,subscriptions table
+2012-06-30,sim,Essar (yu),8.9540036088077209,subscriptions table
+2012-09-30,sim,Safaricom,63.1595527480859292,subscriptions table
+2012-09-30,sim,Airtel,16.8042343286262820,subscriptions table
+2012-09-30,sim,Telkom,10.1675850732279422,subscriptions table
+2012-09-30,sim,Essar (yu),9.8686278500598466,subscriptions table
+2012-12-31,sim,Safaricom,64.4748262660178784,subscriptions table
+2012-12-31,sim,Airtel,16.9377868897427722,subscriptions table
+2012-12-31,sim,Essar (yu),10.5014246827564740,subscriptions table
+2012-12-31,sim,Telkom,8.0859621614828753,subscriptions table
+2013-03-31,sim,Safaricom,65.0645964117928787,subscriptions table
+2013-03-31,sim,Airtel,16.9252307656022901,subscriptions table
+2013-03-31,sim,Essar (yu),10.8810795657230030,subscriptions table
+2013-03-31,sim,Telkom,7.1290932568818281,subscriptions table
+2013-06-30,mobile_money,M-Pesa,70.6993292057568790,subscriptions table
+2013-06-30,mobile_money,Airtel Money,18.4395833497716060,subscriptions table
+2013-06-30,mobile_money,yuCash,9.2247815293181222,subscriptions table
+2013-06-30,mobile_money,MobiKash,0.96758088153477697062,subscriptions table
+2013-06-30,mobile_money,T-Kash,0.66872503361861586470,subscriptions table
+2013-06-30,sim,Safaricom,65.9457190384813173,subscriptions table
+2013-06-30,sim,Airtel,17.0828731227713572,subscriptions table
+2013-06-30,sim,Essar (yu),9.9910891931114114,subscriptions table
+2013-06-30,sim,Telkom,6.9803186456359142,subscriptions table
+2013-09-30,sim,Safaricom,66.5163458908334954,subscriptions table
+2013-09-30,sim,Airtel,17.5838759962539822,subscriptions table
+2013-09-30,sim,Essar (yu),8.8440568961761776,subscriptions table
+2013-09-30,sim,Telkom,7.0557212167363449,subscriptions table
+2013-12-31,sim,Safaricom,67.8663498122601550,subscriptions table
+2013-12-31,sim,Airtel,16.4689584473380304,subscriptions table
+2013-12-31,sim,Essar (yu),8.4619775830074767,subscriptions table
+2013-12-31,sim,Telkom,7.2027141573943379,subscriptions table
+2014-03-31,mobile_money,M-Pesa,72.2989638229773884,subscriptions table
+2014-03-31,mobile_money,Airtel Money,17.1153704320426542,subscriptions table
+2014-03-31,mobile_money,yuCash,8.0213321833837190,subscriptions table
+2014-03-31,mobile_money,MobiKash,1.8823596610215490,subscriptions table
+2014-03-31,mobile_money,T-Kash,0.68197390057468946295,subscriptions table
+2014-03-31,sim,Safaricom,67.7580457658140968,subscriptions table
+2014-03-31,sim,Airtel,16.4972871664510996,subscriptions table
+2014-03-31,sim,Essar (yu),8.0352804239446663,subscriptions table
+2014-03-31,sim,Telkom,7.7093866437901372,subscriptions table
+2014-06-30,mobile_money,M-Pesa,72.9349941782357888,subscriptions table
+2014-06-30,mobile_money,Airtel Money,11.9446720890524316,subscriptions table
+2014-06-30,mobile_money,yuCash,7.9187463094189768,subscriptions table
+2014-06-30,mobile_money,MobiKash,4.6604540065137522,subscriptions table
+2014-06-30,mobile_money,Tangaza (Mobile Pay),1.8571374357159841,subscriptions table
+2014-06-30,mobile_money,T-Kash,0.68399598106306657368,subscriptions table
+2014-06-30,sim,Safaricom,68.0027995689316321,subscriptions table
+2014-06-30,sim,Airtel,15.7188588503526580,subscriptions table
+2014-06-30,sim,Telkom,8.3276538867463409,subscriptions table
+2014-06-30,sim,Essar (yu),7.9506876939693689,subscriptions table
+2014-09-30,mobile_money,M-Pesa,72.5949365130579846,subscriptions table
+2014-09-30,mobile_money,Airtel Money,11.9319345878767265,subscriptions table
+2014-09-30,mobile_money,yuCash,7.8155625763980676,subscriptions table
+2014-09-30,mobile_money,MobiKash,5.1387471708716199,subscriptions table
+2014-09-30,mobile_money,Tangaza (Mobile Pay),1.8327565432778163,subscriptions table
+2014-09-30,mobile_money,T-Kash,0.68606260851778513347,subscriptions table
+2014-09-30,sim,Safaricom,66.6787075814856729,subscriptions table
+2014-09-30,sim,Airtel,16.4864455939650939,subscriptions table
+2014-09-30,sim,Telkom,9.2248920223817587,subscriptions table
+2014-09-30,sim,Essar (yu),7.6099548021674745,subscriptions table
+2014-12-31,mobile_money,M-Pesa,77.4357718056715603,subscriptions table
+2014-12-31,mobile_money,Airtel Money,12.4353846428754648,subscriptions table
+2014-12-31,mobile_money,MobiKash,5.9467513775021717,subscriptions table
+2014-12-31,mobile_money,Tangaza (Mobile Pay),1.9350684759370156,subscriptions table
+2014-12-31,mobile_money,Equitel Money,1.5163946631866207,subscriptions table
+2014-12-31,mobile_money,T-Kash,0.73062903482716687716,subscriptions table
+2014-12-31,sim,Safaricom,67.3707983178598189,subscriptions table
+2014-12-31,sim,Airtel,22.6287143577913961,subscriptions table
+2014-12-31,sim,Telkom,10.0004873243487850,subscriptions table
+2015-03-31,mobile_money,M-Pesa,76.9781627249372198,subscriptions table
+2015-03-31,mobile_money,Airtel Money,11.6538580753467258,subscriptions table
+2015-03-31,mobile_money,MobiKash,6.2889247221332197,subscriptions table
+2015-03-31,mobile_money,Equitel Money,2.4843784202092531,subscriptions table
+2015-03-31,mobile_money,Tangaza (Mobile Pay),1.8793705200798765,subscriptions table
+2015-03-31,mobile_money,T-Kash,0.71530553729370510749,subscriptions table
+2015-03-31,sim,Safaricom,67.1003171568390908,subscriptions table
+2015-03-31,sim,Airtel,20.1629874551570096,subscriptions table
+2015-03-31,sim,Telkom,10.8235716970665759,subscriptions table
+2015-03-31,sim,Finserve (Equitel),1.9131236909373237,subscriptions table
+2015-06-30,mobile_money,M-Pesa,76.9169390571133197,subscriptions table
+2015-06-30,mobile_money,Airtel Money,11.2457915856223984,subscriptions table
+2015-06-30,mobile_money,MobiKash,6.1789616048423259,subscriptions table
+2015-06-30,mobile_money,Equitel Money,3.1491663915126645,subscriptions table
+2015-06-30,mobile_money,Tangaza (Mobile Pay),1.8151368825075589,subscriptions table
+2015-06-30,mobile_money,T-Kash,0.69400447840173253301,subscriptions table
+2015-06-30,sim,Safaricom,66.9670810229888466,subscriptions table
+2015-06-30,sim,Airtel,19.3903595316505599,subscriptions table
+2015-06-30,sim,Telkom,11.2233750165210035,subscriptions table
+2015-06-30,sim,Finserve (Equitel),2.4191844288395899,subscriptions table
+2015-09-30,mobile_money,M-Pesa,76.8923065375561812,subscriptions table
+2015-09-30,mobile_money,Airtel Money,10.8243060010244143,subscriptions table
+2015-09-30,mobile_money,MobiKash,6.0954630401196494,subscriptions table
+2015-09-30,mobile_money,Equitel Money,3.7733368731456816,subscriptions table
+2015-09-30,mobile_money,Tangaza (Mobile Pay),1.7498302488548313,subscriptions table
+2015-09-30,mobile_money,T-Kash,0.66475729929924225313,subscriptions table
+2015-09-30,sim,Safaricom,66.2764790906860750,subscriptions table
+2015-09-30,sim,Airtel,19.0522027253145612,subscriptions table
+2015-09-30,sim,Telkom,11.8035958445968617,subscriptions table
+2015-09-30,sim,Finserve (Equitel),2.8677223394025021,subscriptions table
+2015-12-31,mobile_money,M-Pesa,71.7216949298383057,subscriptions table
+2015-12-31,mobile_money,Airtel Money,13.8090752816931970,subscriptions table
+2015-12-31,mobile_money,MobiKash,6.6082171839998840,subscriptions table
+2015-12-31,mobile_money,Equitel Money,5.2598404276493843,subscriptions table
+2015-12-31,mobile_money,Tangaza (Mobile Pay),1.8822320273466309,subscriptions table
+2015-12-31,mobile_money,T-Kash,0.71894014947259817926,subscriptions table
+2015-12-31,sim,Safaricom,64.7178127107199014,subscriptions table
+2015-12-31,sim,Airtel,19.1869093877114676,subscriptions table
+2015-12-31,sim,Telkom,12.3643040725694152,subscriptions table
+2015-12-31,sim,Finserve (Equitel),3.7309738289992158,subscriptions table
+2016-03-31,mobile_money,M-Pesa,66.8777767305249234,subscriptions table
+2016-03-31,mobile_money,Airtel Money,17.0227124976738903,subscriptions table
+2016-03-31,mobile_money,MobiKash,7.1356023274791899,subscriptions table
+2016-03-31,mobile_money,Equitel Money,6.1448205693349864,subscriptions table
+2016-03-31,mobile_money,Tangaza (Mobile Pay),2.0282709935932293,subscriptions table
+2016-03-31,mobile_money,T-Kash,0.79081688139378076809,subscriptions table
+2016-03-31,sim,Safaricom,65.5641736360011779,subscriptions table
+2016-03-31,sim,Airtel,17.5168593346643628,subscriptions table
+2016-03-31,sim,Telkom,12.5321512514419189,subscriptions table
+2016-03-31,sim,Finserve (Equitel),4.3864040709375253,subscriptions table
+2016-03-31,sim,Sema Mobile,0.00041170695501510013,subscriptions table
+2016-06-30,mobile_money,M-Pesa,65.0846141368101233,subscriptions table
+2016-06-30,mobile_money,Airtel Money,18.4525152532934580,subscriptions table
+2016-06-30,mobile_money,Equitel Money,7.0734535992822865,subscriptions table
+2016-06-30,mobile_money,MobiKash,6.7382238583167453,subscriptions table
+2016-06-30,mobile_money,Tangaza (Mobile Pay),1.9143233513074705,subscriptions table
+2016-06-30,mobile_money,T-Kash,0.73686980098991634444,subscriptions table
+2016-06-30,sim,Safaricom,65.2056643128453672,subscriptions table
+2016-06-30,sim,Airtel,16.5614521096894433,subscriptions table
+2016-06-30,sim,Telkom,13.1664703654741283,subscriptions table
+2016-06-30,sim,Finserve (Equitel),5.0657219811069256,subscriptions table
+2016-06-30,sim,Sema Mobile,0.00069123088413557757,subscriptions table
+2016-09-30,mobile_money,M-Pesa,66.4797462580700646,subscriptions table
+2016-09-30,mobile_money,Airtel Money,18.8518227843492704,subscriptions table
+2016-09-30,mobile_money,Equitel Money,6.7228180488478559,subscriptions table
+2016-09-30,mobile_money,MobiKash,5.7013844357610730,subscriptions table
+2016-09-30,mobile_money,Tangaza (Mobile Pay),1.6195480448616700,subscriptions table
+2016-09-30,mobile_money,T-Kash,0.62468042811006607471,subscriptions table
+2016-09-30,sim,Safaricom,68.9461140534293299,subscriptions table
+2016-09-30,sim,Airtel,17.5342063492721493,subscriptions table
+2016-09-30,sim,Telkom,7.6015609325177382,subscriptions table
+2016-09-30,sim,Finserve (Equitel),5.9174294907615445,subscriptions table
+2016-09-30,sim,Sema Mobile,0.00068917401923800775,subscriptions table
+2016-12-31,mobile_money,M-Pesa,67.4252752890653948,subscriptions table
+2016-12-31,mobile_money,Airtel Money,20.9764898562711302,subscriptions table
+2016-12-31,mobile_money,MobiKash,5.5402096302293171,subscriptions table
+2016-12-31,mobile_money,Equitel Money,3.8769460002890279,subscriptions table
+2016-12-31,mobile_money,Tangaza (Mobile Pay),1.5737643682615372,subscriptions table
+2016-12-31,mobile_money,T-Kash,0.60731485588359276670,subscriptions table
+2016-12-31,sim,Safaricom,71.1574399056307460,subscriptions table
+2016-12-31,sim,Airtel,17.5708274763848556,subscriptions table
+2016-12-31,sim,Telkom,7.4329973474038964,subscriptions table
+2016-12-31,sim,Finserve (Equitel),3.8380426465543699,subscriptions table
+2016-12-31,sim,Sema Mobile,0.00069262402613214015,subscriptions table
+2017-03-31,mobile_money,M-Pesa,79.9891334498047434,subscriptions table
+2017-03-31,mobile_money,MobiKash,6.4360474657302481,subscriptions table
+2017-03-31,mobile_money,Airtel Money,6.2829354861664786,subscriptions table
+2017-03-31,mobile_money,Equitel Money,6.2711213350353844,subscriptions table
+2017-03-31,mobile_money,T-Kash,0.70589734541034388111,subscriptions table
+2017-03-31,mobile_money,Tangaza (Mobile Pay),0.31486491785280163118,subscriptions table
+2017-03-31,sim,Safaricom,71.8682419770222621,subscriptions table
+2017-03-31,sim,Airtel,16.3328757649811230,subscriptions table
+2017-03-31,sim,Telkom,7.1642170717342106,subscriptions table
+2017-03-31,sim,Finserve (Equitel),4.4123720842023862,subscriptions table
+2017-03-31,sim,Mobile Pay,0.22153951416418263660,subscriptions table
+2017-03-31,sim,Sema Mobile,0.00075358789583545360,subscriptions table
+2017-06-30,mobile_money,M-Pesa,80.5860491941714941,subscriptions table
+2017-06-30,mobile_money,Equitel Money,6.6424128079978606,subscriptions table
+2017-06-30,mobile_money,MobiKash,6.3142099287372820,subscriptions table
+2017-06-30,mobile_money,Airtel Money,5.4520424575742693,subscriptions table
+2017-06-30,mobile_money,T-Kash,0.69259847689243998548,subscriptions table
+2017-06-30,mobile_money,Tangaza (Mobile Pay),0.31268713462665399761,subscriptions table
+2017-06-30,sim,Safaricom,72.6012827390003784,subscriptions table
+2017-06-30,sim,Airtel,15.3483915190550418,subscriptions table
+2017-06-30,sim,Telkom,7.1995745796592087,subscriptions table
+2017-06-30,sim,Finserve (Equitel),4.6320473719032011,subscriptions table
+2017-06-30,sim,Mobile Pay,0.21805052802972398349,subscriptions table
+2017-06-30,sim,Sema Mobile,0.00065326235244591857,subscriptions table
+2017-09-30,mobile_money,M-Pesa,80.8383529610228697,subscriptions table
+2017-09-30,mobile_money,Equitel Money,6.7679331964529911,subscriptions table
+2017-09-30,mobile_money,MobiKash,6.2877181472815551,subscriptions table
+2017-09-30,mobile_money,Airtel Money,5.7907294273180067,subscriptions table
+2017-09-30,mobile_money,Tangaza (Mobile Pay),0.31526626792457729037,subscriptions table
+2017-09-30,sim,Safaricom,71.8779256477728901,subscriptions table
+2017-09-30,sim,Airtel,14.8795708289888735,subscriptions table
+2017-09-30,sim,Telkom,8.3746472892483719,subscriptions table
+2017-09-30,sim,Finserve (Equitel),4.6506500987233034,subscriptions table
+2017-09-30,sim,Mobile Pay,0.21656511442209886945,subscriptions table
+2017-09-30,sim,Sema Mobile,0.00064102084446233670,subscriptions table
+2017-12-31,mobile_money,M-Pesa,78.0455648642812720,subscriptions table
+2017-12-31,mobile_money,Airtel Money,9.3135348858585456,subscriptions table
+2017-12-31,mobile_money,Equitel Money,6.4333456278767324,subscriptions table
+2017-12-31,mobile_money,MobiKash,5.9079663608761434,subscriptions table
+2017-12-31,mobile_money,Tangaza (Mobile Pay),0.29958826110730676812,subscriptions table
+2017-12-31,sim,Safaricom,69.0507969978541921,subscriptions table
+2017-12-31,sim,Airtel,17.2136312907670047,subscriptions table
+2017-12-31,sim,Telkom,9.0168146015930965,subscriptions table
+2017-12-31,sim,Finserve (Equitel),4.5085415991817281,subscriptions table
+2017-12-31,sim,Mobile Pay,0.20995392070588912900,subscriptions table
+2017-12-31,sim,Sema Mobile,0.00026158989808948051,subscriptions table
+2018-03-31,mobile_money,M-Pesa,81.2443350068490115,subscriptions table
+2018-03-31,mobile_money,Airtel Money,11.6478718247092821,subscriptions table
+2018-03-31,mobile_money,Equitel Money,6.6797393974312857,subscriptions table
+2018-03-31,mobile_money,Tangaza (Mobile Pay),0.31072901861068995502,subscriptions table
+2018-03-31,mobile_money,T-Kash,0.11732475239973078077,subscriptions table
+2018-03-31,sim,Safaricom,67.0234815536530606,subscriptions table
+2018-03-31,sim,Airtel,19.7409913365948957,subscriptions table
+2018-03-31,sim,Telkom,8.6243653605049708,subscriptions table
+2018-03-31,sim,Finserve (Equitel),4.4067742749847674,subscriptions table
+2018-03-31,sim,Mobile Pay,0.20413361619770393540,subscriptions table
+2018-03-31,sim,Sema Mobile,0.00025385806460152829,subscriptions table
+2018-06-30,mobile_money,M-Pesa,80.6864450688712400,subscriptions table
+2018-06-30,mobile_money,Airtel Money,12.1955903928096655,subscriptions table
+2018-06-30,mobile_money,Equitel Money,6.6008654271001446,subscriptions table
+2018-06-30,mobile_money,Tangaza (Mobile Pay),0.30474360809868218152,subscriptions table
+2018-06-30,mobile_money,T-Kash,0.21235550312026765359,subscriptions table
+2018-06-30,sim,Safaricom,65.3514987677158674,subscriptions table
+2018-06-30,sim,Airtel,21.3839063876620080,subscriptions table
+2018-06-30,sim,Telkom,8.7677189396764944,subscriptions table
+2018-06-30,sim,Finserve (Equitel),4.2989915345147964,subscriptions table
+2018-06-30,sim,Mobile Pay,0.19763858950187140233,subscriptions table
+2018-06-30,sim,Sema Mobile,0.00024578092896237700,subscriptions table
+2018-09-30,mobile_money,M-Pesa,81.2691786566896944,subscriptions table
+2018-09-30,mobile_money,Airtel Money,11.5319729414982628,subscriptions table
+2018-09-30,mobile_money,Equitel Money,6.6883464238120241,subscriptions table
+2018-09-30,mobile_money,Tangaza (Mobile Pay),0.30928587167352422357,subscriptions table
+2018-09-30,mobile_money,T-Kash,0.20121610632649451045,subscriptions table
+2018-09-30,sim,Safaricom,64.2151768634215768,subscriptions table
+2018-09-30,sim,Airtel,22.3326095242817299,subscriptions table
+2018-09-30,sim,Telkom,8.9824200053175882,subscriptions table
+2018-09-30,sim,Finserve (Equitel),4.2722347822853371,subscriptions table
+2018-09-30,sim,Mobile Pay,0.19755882469376795217,subscriptions table
+2018-12-31,mobile_money,M-Pesa,80.8491611329193052,subscriptions table
+2018-12-31,mobile_money,Airtel Money,11.9299645261970934,subscriptions table
+2018-12-31,mobile_money,Equitel Money,6.5629871134477784,subscriptions table
+2018-12-31,mobile_money,T-Kash,0.36300311875918933951,subscriptions table
+2018-12-31,mobile_money,Tangaza (Mobile Pay),0.29488410867663361442,subscriptions table
+2018-12-31,sim,Safaricom,63.2720691099226830,subscriptions table
+2018-12-31,sim,Airtel,23.3608746252380992,subscriptions table
+2018-12-31,sim,Telkom,8.9854878939860929,subscriptions table
+2018-12-31,sim,Finserve (Equitel),4.1931637126442610,subscriptions table
+2018-12-31,sim,Mobile Pay,0.18840465820886386514,subscriptions table
+2019-03-31,mobile_money,M-Pesa,81.2994869293967916,subscriptions table
+2019-03-31,mobile_money,Airtel Money,12.7111306647374199,subscriptions table
+2019-03-31,mobile_money,Equitel Money,5.3718306891337084,subscriptions table
+2019-03-31,mobile_money,T-Kash,0.32307460355095434027,subscriptions table
+2019-03-31,mobile_money,Tangaza (Mobile Pay),0.29447711318112569378,subscriptions table
+2019-03-31,sim,Safaricom,62.4024217471748794,subscriptions table
+2019-03-31,sim,Airtel,26.0941753162466078,subscriptions table
+2019-03-31,sim,Telkom,7.9434068423442142,subscriptions table
+2019-03-31,sim,Finserve (Equitel),3.3749836647404532,subscriptions table
+2019-03-31,sim,Mobile Pay,0.18501242949384533274,subscriptions table
+2019-06-30,mobile_money,M-Pesa,82.4295034242960209,subscriptions table
+2019-06-30,mobile_money,Airtel Money,11.2799362571638452,subscriptions table
+2019-06-30,mobile_money,Equitel Money,5.7681836947293483,subscriptions table
+2019-06-30,mobile_money,Tangaza (Mobile Pay),0.28931006126174866323,subscriptions table
+2019-06-30,mobile_money,T-Kash,0.23306656254903686954,subscriptions table
+2019-06-30,sim,Safaricom,63.4838434514330733,subscriptions table
+2019-06-30,sim,Airtel,24.6068626694569853,subscriptions table
+2019-06-30,sim,Telkom,8.1191409179585947,subscriptions table
+2019-06-30,sim,Finserve (Equitel),3.6083860990761183,subscriptions table
+2019-06-30,sim,Mobile Pay,0.18176686207522838266,subscriptions table
+2019-09-30,mobile_money,M-Pesa,88.4244176992526308,subscriptions table
+2019-09-30,mobile_money,Airtel Money,11.1848129633659460,subscriptions table
+2019-09-30,mobile_money,Tangaza (Mobile Pay),0.30179118515050307481,subscriptions table
+2019-09-30,mobile_money,T-Kash,0.08897815223092012046,subscriptions table
+2019-09-30,sim,Safaricom,64.9220522831999811,subscriptions table
+2019-09-30,sim,Airtel,24.6440238205802194,subscriptions table
+2019-09-30,sim,Telkom,6.6842030351346290,subscriptions table
+2019-09-30,sim,Finserve (Equitel),3.5716409848849106,subscriptions table
+2019-09-30,sim,Mobile Pay,0.17807987620025977408,subscriptions table
+2019-12-31,mobile_money,M-Pesa,98.7971420610271681,subscriptions table
+2019-12-31,mobile_money,Airtel Money,1.1351925425120010,subscriptions table
+2019-12-31,mobile_money,T-Kash,0.06766539646083092568,subscriptions table
+2019-12-31,sim,Safaricom,64.7691047521755690,subscriptions table
+2019-12-31,sim,Airtel,25.8792784895718208,subscriptions table
+2019-12-31,sim,Telkom,6.2174229665619213,subscriptions table
+2019-12-31,sim,Finserve (Equitel),3.1341937916906888,subscriptions table
+2020-03-31,mobile_money,M-Pesa,98.8247859550626667,subscriptions table
+2020-03-31,mobile_money,Airtel Money,1.1295305211885994,subscriptions table
+2020-03-31,mobile_money,T-Kash,0.04568352374873383521,subscriptions table
+2020-03-31,sim,Safaricom,64.4982374217820368,subscriptions table
+2020-03-31,sim,Airtel,26.5951635372477377,subscriptions table
+2020-03-31,sim,Telkom,5.7794890135293175,subscriptions table
+2020-03-31,sim,Finserve (Equitel),3.1271100274409080,subscriptions table
+2020-06-30,mobile_money,M-Pesa,98.9371649805301357,subscriptions table
+2020-06-30,mobile_money,Airtel Money,1.0169640144767437,subscriptions table
+2020-06-30,mobile_money,T-Kash,0.04587100499312065994,subscriptions table
+2020-06-30,sim,Safaricom,64.1516818068772059,subscriptions table
+2020-06-30,sim,Airtel,26.8399490309269327,subscriptions table
+2020-06-30,sim,Telkom,6.0340650879663977,subscriptions table
+2020-06-30,sim,Finserve (Equitel),2.9743040742294638,subscriptions table
+2020-09-30,mobile_money,M-Pesa,98.8230123650056070,subscriptions table
+2020-09-30,mobile_money,Airtel Money,1.0735792083227002,subscriptions table
+2020-09-30,mobile_money,T-Kash,0.10340842667169276182,subscriptions table
+2020-09-30,sim,Safaricom,63.7408761581859500,subscriptions table
+2020-09-30,sim,Airtel,27.1834781908602148,subscriptions table
+2020-09-30,sim,Telkom,6.2937183999889845,subscriptions table
+2020-09-30,sim,Finserve (Equitel),2.7819272509648507,subscriptions table
+2020-12-31,sim,Safaricom,63.6216239912049236,subscriptions table
+2020-12-31,sim,Airtel,27.1573923546982698,subscriptions table
+2020-12-31,sim,Telkom,6.2262257603555341,subscriptions table
+2020-12-31,sim,Finserve (Equitel),2.7327095757970212,subscriptions table
+2020-12-31,sim,Jamii Telecom,0.26204831794425121152,subscriptions table
+2021-03-31,sim,Safaricom,64.4020135562938305,subscriptions table
+2021-03-31,sim,Airtel,26.6103671279161980,subscriptions table
+2021-03-31,sim,Telkom,6.2049537004652307,subscriptions table
+2021-03-31,sim,Finserve (Equitel),2.4952676539885104,subscriptions table
+2021-03-31,sim,Jamii Telecom,0.28739796133623032329,subscriptions table
+2021-06-30,mobile_money,M-Pesa,98.8624914671859191,subscriptions table
+2021-06-30,mobile_money,Airtel Money,0.78630406424609329599,subscriptions table
+2021-06-30,mobile_money,T-Kash,0.35120446856798760768,subscriptions table
+2021-06-30,sim,Safaricom,64.2419860668349823,subscriptions table
+2021-06-30,sim,Airtel,26.9048850671179237,subscriptions table
+2021-06-30,sim,Telkom,6.2261368129093835,subscriptions table
+2021-06-30,sim,Finserve (Equitel),2.3221864058864487,subscriptions table
+2021-06-30,sim,Jamii Telecom,0.30480564725126176939,subscriptions table
+2021-09-30,mobile_money,M-Pesa,98.4765972314100435,subscriptions table
+2021-09-30,mobile_money,Airtel Money,0.80129591456266844553,subscriptions table
+2021-09-30,mobile_money,T-Kash,0.72210685402728806048,subscriptions table
+2021-09-30,sim,Safaricom,64.6343831895136750,subscriptions table
+2021-09-30,sim,Airtel,26.3641721215656510,subscriptions table
+2021-09-30,sim,Telkom,6.4122424365397632,subscriptions table
+2021-09-30,sim,Finserve (Equitel),2.2590961655309390,subscriptions table
+2021-09-30,sim,Jamii Telecom,0.33010608684997165355,subscriptions table
+2021-12-31,sim,Safaricom,65.8810795977981038,subscriptions table
+2021-12-31,sim,Airtel,25.2365634120664256,subscriptions table
+2021-12-31,sim,Telkom,6.3665163418335082,subscriptions table
+2021-12-31,sim,Finserve (Equitel),2.1527318127540112,subscriptions table
+2021-12-31,sim,Jamii Telecom,0.36310883554795122494,subscriptions table
+2022-09-30,mobile_money,M-Pesa,96.8,market share chart
+2022-09-30,mobile_money,Airtel Money,3.1,market share chart
+2022-09-30,mobile_money,T-Kash,0.1,market share chart
+2022-09-30,sim,Safaricom,66,market share chart
+2022-09-30,sim,Airtel,26.3,market share chart
+2022-09-30,sim,Telkom,4.9,market share chart
+2022-09-30,sim,Finserve (Equitel),2.3,market share chart
+2022-09-30,sim,Jamii Telecom,0.5,market share chart
+2022-12-31,broadband,Safaricom,65,market share chart
+2022-12-31,broadband,Airtel,27.9,market share chart
+2022-12-31,broadband,Telkom,5.6,market share chart
+2022-12-31,broadband,Jamii Telecom,0.8,market share chart
+2022-12-31,broadband,Finserve (Equitel),0.6,market share chart
+2023-03-31,broadband,Safaricom,64.3,market share chart
+2023-03-31,broadband,Airtel,29.6,market share chart
+2023-03-31,broadband,Telkom,3.9,market share chart
+2023-03-31,broadband,Jamii Telecom,1.1,market share chart
+2023-03-31,broadband,Finserve (Equitel),1,market share chart
+2023-03-31,mobile_money,M-Pesa,96.5,market share chart
+2023-03-31,mobile_money,Airtel Money,3.4,market share chart
+2023-03-31,mobile_money,T-Kash,0.1,market share chart
+2023-03-31,sim,Safaricom,66.2,market share chart
+2023-03-31,sim,Airtel,26.7,market share chart
+2023-03-31,sim,Telkom,4.2,market share chart
+2023-03-31,sim,Finserve (Equitel),2.3,market share chart
+2023-03-31,sim,Jamii Telecom,0.6,market share chart
+2023-06-30,broadband,Safaricom,62.8,market share chart
+2023-06-30,broadband,Airtel,30.5,market share chart
+2023-06-30,broadband,Telkom,3.5,market share chart
+2023-06-30,broadband,Finserve (Equitel),2,market share chart
+2023-06-30,broadband,Jamii Telecom,1.2,market share chart
+2023-06-30,mobile_money,M-Pesa,97.1,market share chart
+2023-06-30,mobile_money,T-Kash,0.1,market share chart
+2023-06-30,sim,Safaricom,66.1,market share chart
+2023-06-30,sim,Airtel,27.2,market share chart
+2023-06-30,sim,Telkom,3.8,market share chart
+2023-06-30,sim,Finserve (Equitel),2.3,market share chart
+2023-06-30,sim,Jamii Telecom,0.6,market share chart
+2023-09-30,broadband,Safaricom,61.9,market share chart
+2023-09-30,broadband,Airtel,32.7,market share chart
+2023-09-30,broadband,Telkom,2.5,market share chart
+2023-09-30,broadband,Finserve (Equitel),1.6,market share chart
+2023-09-30,broadband,Jamii Telecom,1.3,market share chart
+2023-09-30,mobile_money,M-Pesa,97,market share chart
+2023-09-30,mobile_money,Airtel Money,2.9,market share chart
+2023-09-30,mobile_money,T-Kash,0.1,market share chart
+2023-09-30,sim,Safaricom,65.7,market share chart
+2023-09-30,sim,Airtel,28.2,market share chart
+2023-09-30,sim,Telkom,3.1,market share chart
+2023-09-30,sim,Finserve (Equitel),2.2,market share chart
+2023-09-30,sim,Jamii Telecom,0.7,market share chart
+2023-12-31,broadband,Safaricom,63.8,market share chart
+2023-12-31,broadband,Airtel,31.6,market share chart
+2023-12-31,broadband,Telkom,2,market share chart
+2023-12-31,broadband,Jamii Telecom,1.4,market share chart
+2023-12-31,broadband,Finserve (Equitel),1.3,market share chart
+2023-12-31,mobile_money,M-Pesa,97.1,market share chart
+2023-12-31,mobile_money,Airtel Money,2.9,market share chart
+2023-12-31,mobile_money,T-Kash,0,market share chart
+2023-12-31,sim,Safaricom,65.9,market share chart
+2023-12-31,sim,Airtel,29,market share chart
+2023-12-31,sim,Finserve (Equitel),2.3,market share chart
+2023-12-31,sim,Telkom,2,market share chart
+2023-12-31,sim,Jamii Telecom,0.7,market share chart
+2024-03-31,broadband,Safaricom,63.7,market share chart
+2024-03-31,broadband,Airtel,31.5,market share chart
+2024-03-31,broadband,Telkom,1.8,market share chart
+2024-03-31,broadband,Jamii Telecom,1.5,market share chart
+2024-03-31,broadband,Finserve (Equitel),1.5,market share chart
+2024-03-31,mobile_money,M-Pesa,94.9,market share chart
+2024-03-31,mobile_money,Airtel Money,5.1,market share chart
+2024-03-31,mobile_money,T-Kash,0,market share chart
+2024-03-31,sim,Safaricom,65.6,market share chart
+2024-03-31,sim,Airtel,29.2,market share chart
+2024-03-31,sim,Finserve (Equitel),2.2,market share chart
+2024-03-31,sim,Telkom,2.2,market share chart
+2024-03-31,sim,Jamii Telecom,0.8,market share chart
+2024-06-30,broadband,Safaricom,63.2,market share chart
+2024-06-30,broadband,Airtel,31.7,market share chart
+2024-06-30,broadband,Finserve (Equitel),1.8,market share chart
+2024-06-30,broadband,Telkom,1.8,market share chart
+2024-06-30,broadband,Jamii Telecom,1.5,market share chart
+2024-06-30,mobile_money,M-Pesa,93.4,market share chart
+2024-06-30,mobile_money,Airtel Money,6.6,market share chart
+2024-06-30,mobile_money,T-Kash,0,market share chart
+2024-06-30,sim,Safaricom,65.4,market share chart
+2024-06-30,sim,Airtel,29.5,market share chart
+2024-06-30,sim,Finserve (Equitel),2.1,market share chart
+2024-06-30,sim,Telkom,2.1,market share chart
+2024-06-30,sim,Jamii Telecom,0.9,market share chart
+2024-09-30,broadband,Safaricom,63.1,market share chart
+2024-09-30,broadband,Airtel,32.6,market share chart
+2024-09-30,broadband,Telkom,1.7,market share chart
+2024-09-30,broadband,Jamii Telecom,1.6,market share chart
+2024-09-30,broadband,Finserve (Equitel),1,market share chart
+2024-09-30,mobile_money,M-Pesa,92.3,market share chart
+2024-09-30,mobile_money,Airtel Money,7.6,market share chart
+2024-09-30,mobile_money,T-Kash,0,market share chart
+2024-09-30,sim,Safaricom,65.7,market share chart
+2024-09-30,sim,Airtel,29.6,market share chart
+2024-09-30,sim,Finserve (Equitel),2.1,market share chart
+2024-09-30,sim,Telkom,1.7,market share chart
+2024-09-30,sim,Jamii Telecom,0.9,market share chart
+2024-12-31,broadband,Safaricom,63.5,market share chart
+2024-12-31,broadband,Airtel,32.1,market share chart
+2024-12-31,broadband,Telkom,1.6,market share chart
+2024-12-31,broadband,Jamii Telecom,1.5,market share chart
+2024-12-31,broadband,Finserve (Equitel),1.3,market share chart
+2024-12-31,mobile_money,M-Pesa,91,market share chart
+2024-12-31,mobile_money,Airtel Money,8.9,market share chart
+2024-12-31,mobile_money,T-Kash,0,market share chart
+2024-12-31,sim,Safaricom,65.2,market share chart
+2024-12-31,sim,Airtel,30.1,market share chart
+2024-12-31,sim,Finserve (Equitel),2,market share chart
+2024-12-31,sim,Telkom,1.6,market share chart
+2024-12-31,sim,Jamii Telecom,0.9,market share chart
+2025-03-31,broadband,Safaricom,62.9,market share chart
+2025-03-31,broadband,Airtel,32.7,market share chart
+2025-03-31,broadband,Jamii Telecom,1.6,market share chart
+2025-03-31,broadband,Telkom,1.5,market share chart
+2025-03-31,broadband,Finserve (Equitel),1.2,market share chart
+2025-03-31,mobile_money,M-Pesa,90.8,market share chart
+2025-03-31,mobile_money,Airtel Money,9.1,market share chart
+2025-03-31,mobile_money,T-Kash,0,market share chart
+2025-03-31,sim,Safaricom,63.3,market share chart
+2025-03-31,sim,Airtel,32.2,market share chart
+2025-03-31,sim,Finserve (Equitel),2,market share chart
+2025-03-31,sim,Telkom,1.5,market share chart
+2025-03-31,sim,Jamii Telecom,0.9,market share chart
+2025-06-30,broadband,Safaricom,62.8,market share chart
+2025-06-30,broadband,Airtel,33.2,market share chart
+2025-06-30,broadband,Jamii Telecom,1.6,market share chart
+2025-06-30,broadband,Telkom,1.2,market share chart
+2025-06-30,broadband,Finserve (Equitel),1.1,market share chart
+2025-06-30,mobile_money,M-Pesa,90.9,market share chart
+2025-06-30,mobile_money,Airtel Money,9.1,market share chart
+2025-06-30,mobile_money,T-Kash,0,market share chart
+2025-06-30,sim,Safaricom,65.1,market share chart
+2025-06-30,sim,Airtel,30.9,market share chart
+2025-06-30,sim,Finserve (Equitel),2,market share chart
+2025-06-30,sim,Telkom,1.1,market share chart
+2025-06-30,sim,Jamii Telecom,0.9,market share chart
+2025-09-30,broadband,Safaricom,62.7,market share chart
+2025-09-30,broadband,Airtel,33.5,market share chart
+2025-09-30,broadband,Jamii Telecom,1.6,market share chart
+2025-09-30,broadband,Telkom,1.2,market share chart
+2025-09-30,broadband,Finserve (Equitel),1.1,market share chart
+2025-09-30,mobile_money,M-Pesa,89.7,market share chart
+2025-09-30,mobile_money,Airtel Money,10.3,market share chart
+2025-09-30,mobile_money,T-Kash,0,market share chart
+2025-09-30,sim,Safaricom,65.3,market share chart
+2025-09-30,sim,Airtel,30.7,market share chart
+2025-09-30,sim,Finserve (Equitel),1.9,market share chart
+2025-09-30,sim,Telkom,1.1,market share chart
+2025-09-30,sim,Jamii Telecom,1,market share chart
+2025-12-31,broadband,Safaricom,64.3,market share chart
+2025-12-31,broadband,Airtel,32,market share chart
+2025-12-31,broadband,Jamii Telecom,1.6,market share chart
+2025-12-31,broadband,Finserve (Equitel),1.2,market share chart
+2025-12-31,broadband,Telkom,1,market share chart
+2025-12-31,mobile_money,M-Pesa,89,market share chart
+2025-12-31,mobile_money,Airtel Money,11,market share chart
+2025-12-31,mobile_money,T-Kash,0,market share chart
+2025-12-31,sim,Safaricom,66.8,market share chart
+2025-12-31,sim,Airtel,29.2,market share chart
+2025-12-31,sim,Finserve (Equitel),1.9,market share chart
+2025-12-31,sim,Jamii Telecom,1.1,market share chart
+2025-12-31,sim,Telkom,1,market share chart
+2026-03-31,broadband,Safaricom,64.5,market share chart
+2026-03-31,broadband,Airtel,31.8,market share chart
+2026-03-31,broadband,Jamii Telecom,1.7,market share chart
+2026-03-31,broadband,Finserve (Equitel),1.3,market share chart
+2026-03-31,broadband,Telkom,0.7,market share chart
+2026-03-31,mobile_money,M-Pesa,89.1,market share chart
+2026-03-31,mobile_money,Airtel Money,10.9,market share chart
+2026-03-31,mobile_money,T-Kash,0,market share chart
+2026-03-31,sim,Safaricom,68.9,market share chart
+2026-03-31,sim,Airtel,27.6,market share chart
+2026-03-31,sim,Finserve (Equitel),1.8,market share chart
+2026-03-31,sim,Jamii Telecom,1.1,market share chart
+2026-03-31,sim,Telkom,0.7,market share chart
+2026-06-30,broadband,Safaricom,64.6,market share chart
+2026-06-30,broadband,Airtel,31.9,market share chart
+2026-06-30,broadband,Jamii Telecom,1.7,market share chart
+2026-06-30,broadband,Finserve (Equitel),1.3,market share chart
+2026-06-30,broadband,Telkom,0.6,market share chart
+2026-06-30,mobile_money,M-Pesa,88.8,market share chart
+2026-06-30,mobile_money,Airtel Money,11.1,market share chart
+2026-06-30,mobile_money,T-Kash,0,market share chart
+2026-06-30,sim,Safaricom,69.8,market share chart
+2026-06-30,sim,Airtel,26.8,market share chart
+2026-06-30,sim,Finserve (Equitel),1.7,market share chart
+2026-06-30,sim,Jamii Telecom,1.1,market share chart
+2026-06-30,sim,Telkom,0.6,market share chart

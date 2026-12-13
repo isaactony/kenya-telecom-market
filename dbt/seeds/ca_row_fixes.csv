@@ -1,0 +1,2 @@
+report,line,action,reason
+ca_2014-15_Q4.pdf,367,drop,"The Total row's agent counts are split over two lines in the PDF (126,62 / 2 and 110,88 / 2). The row is dropped rather than repaired; its subscription totals sit on the line below and are kept."

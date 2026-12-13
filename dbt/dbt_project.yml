@@ -1,0 +1,35 @@
+name: telecom_market
+version: "1.0.0"
+profile: telecom_market
+config-version: 2
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+vars:
+  # Real values are expressed in shillings of this quarter (the last one in the Authority's
+  # transaction tables).
+  cpi_base_quarter: "2022-06-30"
+  # A value transcribed from a chart has to appear in the chart's OCR text within this many digits
+  # of rounding.
+  share_tolerance_pct: 0.15
+
+models:
+  telecom_market:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+      +grants:
+        select: ["metabase_reader"]
+
+seeds:
+  telecom_market:
+    +schema: reference

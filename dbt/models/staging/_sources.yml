@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Source files as delivered, every value as text. Loaded by ingest/load_raw.py.
+    tables:
+      - name: ca_reports
+        description: One row per Communications Authority quarterly sector statistics report, with its address and hash.
+      - name: ca_table_rows
+        description: >
+          Every data row of every text table in the reports, from ingest/extract_tables.py. `values` and
+          `value_ends` are pipe-separated, in reading order. `above` and `below` hold the text lines next to
+          the row, because operator names often wrap onto them.
+      - name: ca_figure_ocr
+        description: Every piece of text Apple's Vision recogniser found on the chart images, with its position.
+      - name: imf_cpi_monthly
+        description: Kenya's consumer price index, all items, monthly, from the IMF CPI dataset.

@@ -1,0 +1,201 @@
+as_of,provider,subscriptions,agents,p2p_value,p2p_volume,transactions_value,deposits_value,subscription_share_pct,share_source,subscription_definition
+2013-06-30,Airtel Money,4580467,5439,,,,,18.4395833497716060,subscriptions table,Subscriptions
+2013-06-30,MobiKash,240351,1236,,,,,0.96758088153477697062,subscriptions table,Subscriptions
+2013-06-30,M-Pesa,17561999,72546,,,,,70.6993292057568790,subscriptions table,Subscriptions
+2013-06-30,T-Kash,166114,645,,,,,0.66872503361861586470,subscriptions table,Subscriptions
+2013-06-30,yuCash,2291473,1556,,,,,9.2247815293181222,subscriptions table,Subscriptions
+2014-03-31,Airtel Money,4578587,10990,,,,,17.1153704320426542,subscriptions table,Subscriptions
+2014-03-31,MobiKash,503556,1596,,,,,1.8823596610215490,subscriptions table,Subscriptions
+2014-03-31,M-Pesa,19340925,81436,,,,,72.2989638229773884,subscriptions table,Subscriptions
+2014-03-31,T-Kash,182437,9231,,,,,0.68197390057468946295,subscriptions table,Subscriptions
+2014-03-31,yuCash,2145812,1070,,,,,8.0213321833837190,subscriptions table,Subscriptions
+2014-06-30,Airtel Money,3238754,10990,,,,,11.9446720890524316,subscriptions table,Subscriptions
+2014-06-30,MobiKash,1263665,7765,,,,,4.6604540065137522,subscriptions table,Subscriptions
+2014-06-30,M-Pesa,19776056,80230,,,,,72.9349941782357888,subscriptions table,Subscriptions
+2014-06-30,Tangaza (Mobile Pay),503556,1596,,,,,1.8571374357159841,subscriptions table,Subscriptions
+2014-06-30,T-Kash,185463,9231,,,,,0.68399598106306657368,subscriptions table,Subscriptions
+2014-06-30,yuCash,2147139,1070,,,,,7.9187463094189768,subscriptions table,Subscriptions
+2014-09-30,Airtel Money,3278339,12438,,,,,11.9319345878767265,subscriptions table,Subscriptions
+2014-09-30,MobiKash,1411888,9799,,,,,5.1387471708716199,subscriptions table,Subscriptions
+2014-09-30,M-Pesa,19945702,80330,,,,,72.5949365130579846,subscriptions table,Subscriptions
+2014-09-30,Tangaza (Mobile Pay),503556,1596,,,,,1.8327565432778163,subscriptions table,Subscriptions
+2014-09-30,T-Kash,188498,12137,,,,,0.68606260851778513347,subscriptions table,Subscriptions
+2014-09-30,yuCash,2147352,284,,,,,7.8155625763980676,subscriptions table,Subscriptions
+2014-12-31,Airtel Money,3236016,10990,,,,,12.4353846428754648,subscriptions table,Subscriptions
+2014-12-31,Equitel Money,394606,,,,,,1.5163946631866207,subscriptions table,Subscriptions
+2014-12-31,MobiKash,1547502,11881,,,,,5.9467513775021717,subscriptions table,Subscriptions
+2014-12-31,M-Pesa,20150836,83690,,,,,77.4357718056715603,subscriptions table,Subscriptions
+2014-12-31,Tangaza (Mobile Pay),503556,1596,,,,,1.9350684759370156,subscriptions table,Subscriptions
+2014-12-31,T-Kash,190129,13767,,,,,0.73062903482716687716,subscriptions table,Subscriptions
+2015-03-31,Airtel Money,3122519,10179,,,,,11.6538580753467258,subscriptions table,Subscriptions
+2015-03-31,Equitel Money,665661.00,,,,,,2.4843784202092531,subscriptions table,Subscriptions
+2015-03-31,MobiKash,1685046,13672,,,,,6.2889247221332197,subscriptions table,Subscriptions
+2015-03-31,M-Pesa,20625425,85756,,,,,76.9781627249372198,subscriptions table,Subscriptions
+2015-03-31,Tangaza (Mobile Pay),503556,1596,,,,,1.8793705200798765,subscriptions table,Subscriptions
+2015-03-31,T-Kash,191658,15419,,,,,0.71530553729370510749,subscriptions table,Subscriptions
+2015-06-30,Airtel Money,3119812,9857,,,,,11.2457915856223984,subscriptions table,Subscriptions
+2015-06-30,Equitel Money,873643,,,,,,3.1491663915126645,subscriptions table,Subscriptions
+2015-06-30,MobiKash,1714170,14801,,,,,6.1789616048423259,subscriptions table,Subscriptions
+2015-06-30,M-Pesa,21338328,87119,,,,,76.9169390571133197,subscriptions table,Subscriptions
+2015-06-30,Tangaza (Mobile Pay),503556,1596,,,,,1.8151368825075589,subscriptions table,Subscriptions
+2015-06-30,T-Kash,192531,15984,,,,,0.69400447840173253301,subscriptions table,Subscriptions
+2015-09-30,Airtel Money,3114956,9986,,,,,10.8243060010244143,subscriptions table,Subscriptions
+2015-09-30,Equitel Money,1085869,,,,,,3.7733368731456816,subscriptions table,Subscriptions
+2015-09-30,MobiKash,1754117,16162,,,,,6.0954630401196494,subscriptions table,Subscriptions
+2015-09-30,M-Pesa,22127622,91246,,,,,76.8923065375561812,subscriptions table,Subscriptions
+2015-09-30,Tangaza (Mobile Pay),503556,1596,,,,,1.7498302488548313,subscriptions table,Subscriptions
+2015-09-30,T-Kash,191300,16734,,,,,0.66475729929924225313,subscriptions table,Subscriptions
+2015-12-31,Airtel Money,3694360,10534,0,,12153294869,,13.8090752816931970,subscriptions table,Subscriptions
+2015-12-31,Equitel Money,1407172,,35315027656,,45397543505,,5.2598404276493843,subscriptions table,Subscriptions
+2015-12-31,MobiKash,1767905,16523,1372282418,,1183343054,,6.6082171839998840,subscriptions table,Subscriptions
+2015-12-31,M-Pesa,19187799,96155,356649950651,,754806403141,,71.7216949298383057,subscriptions table,Subscriptions
+2015-12-31,Tangaza (Mobile Pay),503556,1596,0,,0,,1.8822320273466309,subscriptions table,Subscriptions
+2015-12-31,T-Kash,192339,16734,6931398,,196890000,,0.71894014947259817926,subscriptions table,Subscriptions
+2016-03-31,Airtel Money,4226205,11561,5983016437,,12366746730,,17.0227124976738903,subscriptions table,Subscriptions
+2016-03-31,Equitel Money,1525566,,47061636432,,62424620360,,6.1448205693349864,subscriptions table,Subscriptions
+2016-03-31,MobiKash,1771546,16681,118753106,,605725474,,7.1356023274791899,subscriptions table,Subscriptions
+2016-03-31,M-Pesa,16603652,100744,343549594463,,764723345854,,66.8777767305249234,subscriptions table,Subscriptions
+2016-03-31,Tangaza (Mobile Pay),503556,1596,,,,,2.0282709935932293,subscriptions table,Subscriptions
+2016-03-31,T-Kash,196335,17179,5748880,,182238221,,0.79081688139378076809,subscriptions table,Subscriptions
+2016-06-30,Airtel Money,4853869,13944,5983016437,,10897099926,,18.4525152532934580,subscriptions table,Subscriptions
+2016-06-30,Equitel Money,1860647,0,63305627780,,138525612300,,7.0734535992822865,subscriptions table,Subscriptions
+2016-06-30,MobiKash,1772466,16733,118753106,,373539114,,6.7382238583167453,subscriptions table,Subscriptions
+2016-06-30,M-Pesa,17120278,107936,366025969054,,807087001206,,65.0846141368101233,subscriptions table,Subscriptions
+2016-06-30,Tangaza (Mobile Pay),503556,1596,,,,,1.9143233513074705,subscriptions table,Subscriptions
+2016-06-30,T-Kash,193831,18518,4290879,,191440000,,0.73686980098991634444,subscriptions table,Subscriptions
+2016-09-30,Airtel Money,5861480,16377,4579164047,,10821302605,,18.8518227843492704,subscriptions table,Subscriptions
+2016-09-30,Equitel Money,2090284,,80781311050,,219578194319,,6.7228180488478559,subscriptions table,Subscriptions
+2016-09-30,MobiKash,1772696,16749,22876608,,127032829,,5.7013844357610730,subscriptions table,Subscriptions
+2016-09-30,M-Pesa,20670134,114282,389096585671,,851071388318,,66.4797462580700646,subscriptions table,Subscriptions
+2016-09-30,Tangaza (Mobile Pay),503556,1596,,,,,1.6195480448616700,subscriptions table,Subscriptions
+2016-09-30,T-Kash,194228,20694,29611161,,162560000,,0.62468042811006607471,subscriptions table,Subscriptions
+2016-12-31,Airtel Money,6711829,18354,2614634646,,6579991618,,20.9764898562711302,subscriptions table,Subscriptions
+2016-12-31,Equitel Money,1240503,,89592804266,,251578380142,,3.8769460002890279,subscriptions table,Subscriptions
+2016-12-31,MobiKash,1772696,16749,22876608,,127032829,,5.5402096302293171,subscriptions table,Subscriptions
+2016-12-31,M-Pesa,21574006,124084,423693636524,,892878930121,,67.4252752890653948,subscriptions table,Subscriptions
+2016-12-31,Tangaza (Mobile Pay),503556,1596,,,,,1.5737643682615372,subscriptions table,Subscriptions
+2016-12-31,T-Kash,194322,800,4456990,,80029000,,0.60731485588359276670,subscriptions table,Subscriptions
+2017-03-31,Airtel Money,1730524,16623,2614634646,,5843212397,,6.2829354861664786,subscriptions table,Subscriptions
+2017-03-31,Equitel Money,1727270,,92705846614,,271806473195,,6.2711213350353844,subscriptions table,Subscriptions
+2017-03-31,MobiKash,1772696,16749,22876608,,127032829,,6.4360474657302481,subscriptions table,Subscriptions
+2017-03-31,M-Pesa,22031599,135544,424358473777,,890676274606,,79.9891334498047434,subscriptions table,Subscriptions
+2017-03-31,Tangaza (Mobile Pay),86724,4302,749683772,,1434945936,,0.31486491785280163118,subscriptions table,Subscriptions
+2017-03-31,T-Kash,194427,800,3450199,,125674000,,0.70589734541034388111,subscriptions table,Subscriptions
+2017-06-30,Airtel Money,1530645,14872,869489346,,1200124975,,5.4520424575742693,subscriptions table,Subscriptions
+2017-06-30,Equitel Money,1864838,,92550261181,,311817417433,,6.6424128079978606,subscriptions table,Subscriptions
+2017-06-30,MobiKash,1772696,16749,22876608,,127032829,,6.3142099287372820,subscriptions table,Subscriptions
+2017-06-30,M-Pesa,22624298,142832,447666109008,,903637032067,,80.5860491941714941,subscriptions table,Subscriptions
+2017-06-30,Tangaza (Mobile Pay),87786,5404,757982401,,1450485349,,0.31268713462665399761,subscriptions table,Subscriptions
+2017-06-30,T-Kash,194445,800,2025405,,85270000,,0.69259847689243998548,subscriptions table,Subscriptions
+2017-09-30,Airtel Money,1632580,14038,862755908,,1151036654,,5.7907294273180067,subscriptions table,Subscriptions
+2017-09-30,Equitel Money,1908083,,94380691295,,322416284883,,6.7679331964529911,subscriptions table,Subscriptions
+2017-09-30,MobiKash,1772696,16749,22876608,,127032829,,6.2877181472815551,subscriptions table,Subscriptions
+2017-09-30,M-Pesa,22790752,148107,448148241300,,1334737016674,,80.8383529610228697,subscriptions table,Subscriptions
+2017-09-30,Tangaza (Mobile Pay),88883,5643,767174277,,1458055912,,0.31526626792457729037,subscriptions table,Subscriptions
+2017-12-31,Airtel Money,2794543,23515,1015097253,,1586285529,,9.3135348858585456,subscriptions table,Subscriptions
+2017-12-31,Equitel Money,1930337,,102026734760,,350546346428,,6.4333456278767324,subscriptions table,Subscriptions
+2017-12-31,MobiKash,1772696,16749,22876608,,127032829,,5.9079663608761434,subscriptions table,Subscriptions
+2017-12-31,M-Pesa,23417713,152077,492601868872,,1409832629332,,78.0455648642812720,subscriptions table,Subscriptions
+2017-12-31,Tangaza (Mobile Pay),89892,5893,776763956,,1464115021,,0.29958826110730676812,subscriptions table,Subscriptions
+2018-03-31,Airtel Money,3390275,31240,1275216663,,1882921436,,11.6478718247092821,subscriptions table,Active subscriptions
+2018-03-31,Equitel Money,1944231,,114199180800,,389370853200,,6.6797393974312857,subscriptions table,Active subscriptions
+2018-03-31,M-Pesa,23647293,156534,538160441043,,1480556965000,,81.2443350068490115,subscriptions table,Active subscriptions
+2018-03-31,Tangaza (Mobile Pay),90442,6127,766532592,,971850414,,0.31072901861068995502,subscriptions table,Active subscriptions
+2018-03-31,T-Kash,34149,8343,729255,,8144784,,0.11732475239973078077,subscriptions table,Active subscriptions
+2018-06-30,Airtel Money,3619415,24533,1170665840,,1270252917,,12.1955903928096655,subscriptions table,Active subscriptions
+2018-06-30,Equitel Money,1959009,,117036101700,,413423114000,,6.6008654271001446,subscriptions table,Active subscriptions
+2018-06-30,M-Pesa,23946174,159726,556605518202,,1503293228098,,80.6864450688712400,subscriptions table,Active subscriptions
+2018-06-30,Tangaza (Mobile Pay),90442,6127,766532592,,971850414,,0.30474360809868218152,subscriptions table,Active subscriptions
+2018-06-30,T-Kash,63023,16554,13899525,,118024097,,0.21235550312026765359,subscriptions table,Active subscriptions
+2018-09-30,Airtel Money,3434843,27267,1213897584,,1153142919,,11.5319729414982628,subscriptions table,Active subscriptions
+2018-09-30,Equitel Money,1992150,,125981207772,,439188528611,,6.6883464238120241,subscriptions table,Active subscriptions
+2018-09-30,M-Pesa,24206341,162800,590345941145,,1585729101317,,81.2691786566896944,subscriptions table,Active subscriptions
+2018-09-30,Tangaza (Mobile Pay),92122,6890,729012558,,1379068293,,0.30928587167352422357,subscriptions table,Active subscriptions
+2018-09-30,T-Kash,59933,21538,12820830,,197106156,,0.20121610632649451045,subscriptions table,Active subscriptions
+2018-12-31,Airtel Money,3773090,23659,1163719284,,906690266,,11.9299645261970934,subscriptions table,Active subscriptions
+2018-12-31,Equitel Money,2075676,,122965573252,,467223285354,,6.5629871134477784,subscriptions table,Active subscriptions
+2018-12-31,M-Pesa,25570165,168620,606924431213,,1649729513242,,80.8491611329193052,subscriptions table,Active subscriptions
+2018-12-31,Tangaza (Mobile Pay),93263,6908,789472713,,1388443219,,0.29488410867663361442,subscriptions table,Active subscriptions
+2018-12-31,T-Kash,114807,24744,80114775,,364526801,,0.36300311875918933951,subscriptions table,Active subscriptions
+2019-03-31,Airtel Money,4075475,21259,1182913799,,929041007,,12.7111306647374199,subscriptions table,Active subscriptions
+2019-03-31,Equitel Money,1722330,,119048122968,,453742511899,,5.3718306891337084,subscriptions table,Active subscriptions
+2019-03-31,M-Pesa,26066448,167083,615900799000,,1665077507001,,81.2994869293967916,subscriptions table,Active subscriptions
+2019-03-31,Tangaza (Mobile Pay),94416,6976,834197180,,1403208969,,0.29447711318112569378,subscriptions table,Active subscriptions
+2019-03-31,T-Kash,103585,27766,91677479,,350536456,,0.32307460355095434027,subscriptions table,Active subscriptions
+2019-06-30,Airtel Money,3681194,20199,1280344229,,843946792,1856399669,11.2799362571638452,subscriptions table,Active subscriptions
+2019-06-30,Equitel Money,1882440,59082,126538062594,,469859028068,81092368181,5.7681836947293483,subscriptions table,Active subscriptions
+2019-06-30,M-Pesa,26900772,176184,642204770291,,1711220565819,586274211839,82.4295034242960209,subscriptions table,Active subscriptions
+2019-06-30,Tangaza (Mobile Pay),94416,6976,834197180,,1403208969,56557865,0.28931006126174866323,subscriptions table,Active subscriptions
+2019-06-30,T-Kash,76061,27991,104005624,,301807854,66136859,0.23306656254903686954,subscriptions table,Active subscriptions
+2019-09-30,Airtel Money,3499192,24002,1421160502,,806252362,1851266546,11.1848129633659460,subscriptions table,Active subscriptions
+2019-09-30,M-Pesa,27663763,176084,662705586896,,1755466393742,602285179826,88.4244176992526308,subscriptions table,Active subscriptions
+2019-09-30,Tangaza (Mobile Pay),94416,6976,846424288,,1418548110,57455738,0.30179118515050307481,subscriptions table,Active subscriptions
+2019-09-30,T-Kash,27837,28106,63681973,,169350347,41868036,0.08897815223092012046,subscriptions table,Active subscriptions
+2019-12-31,Airtel Money,328938,26313,426493537,3666458,,1963158344,1.1351925425120010,subscriptions table,Active registered subscriptions
+2019-12-31,M-Pesa,28627861,175959,684005904527,460600528,,604968609203,98.7971420610271681,subscriptions table,Active registered subscriptions
+2019-12-31,T-Kash,19607,3056,75587883,86481,,27923145,0.06766539646083092568,subscriptions table,Active registered subscriptions
+2020-03-31,Airtel Money,329660,26326,348319162,2341724,,1580872000,1.1295305211885994,subscriptions table,Active registered subscriptions
+2020-03-31,M-Pesa,28842584,173259,673653893750,447483167,,606560234834,98.8247859550626667,subscriptions table,Active registered subscriptions
+2020-03-31,T-Kash,13333,2517,68842533,65596,,23810097,0.04568352374873383521,subscriptions table,Active registered subscriptions
+2020-06-30,Airtel Money,310359,24805,561452988,1206155,,1625144206,1.0169640144767437,subscriptions table,Active registered subscriptions
+2020-06-30,M-Pesa,30193831,195854,721929034399,557767243,,632382762032,98.9371649805301357,subscriptions table,Active registered subscriptions
+2020-06-30,T-Kash,13999,2525,61283181,69066,,19647448,0.04587100499312065994,subscriptions table,Active registered subscriptions
+2020-09-30,Airtel Money,341306,25206,488782396,1055274,,1928947106,1.0735792083227002,subscriptions table,Active registered subscriptions
+2020-09-30,M-Pesa,31417232,215367,895920603089,712764895,,886157500354,98.8230123650056070,subscriptions table,Active registered subscriptions
+2020-09-30,T-Kash,32875,4551,86031897,135688,,20958476,0.10340842667169276182,subscriptions table,Active registered subscriptions
+2021-06-30,Airtel Money,272570,21277,341953149,234752,,1944025513,0.78630406424609329599,subscriptions table,Active registered subscriptions
+2021-06-30,M-Pesa,34270393,283357,1010047308421,837794076,,1016001168478,98.8624914671859191,subscriptions table,Active registered subscriptions
+2021-06-30,T-Kash,121744,7768,143784577,234795,,94962774,0.35120446856798760768,subscriptions table,Active registered subscriptions
+2021-09-30,Airtel Money,277143,22197,402575469,302581,,1852959029,0.80129591456266844553,subscriptions table,Active registered subscriptions
+2021-09-30,M-Pesa,34059951,257840,1081370976204,911300298,,1179378001797,98.4765972314100435,subscriptions table,Active registered subscriptions
+2021-09-30,T-Kash,249754,9058,126793793,437047,,39887587,0.72210685402728806048,subscriptions table,Active registered subscriptions
+2021-12-31,Airtel Money,,22802,388465973,539720,,1360313880,,,Active registered subscriptions
+2021-12-31,M-Pesa,,261150,1126687492673,1009200196,,1252099308413,,,Active registered subscriptions
+2021-12-31,T-Kash,,8349,169237668,637117,,84936063,,,Active registered subscriptions
+2022-03-31,Airtel Money,,23236,513089592,805719,,1529497807,,,Active registered subscriptions
+2022-03-31,M-Pesa,,262004,1109557282367,1040101924,,1256236708169,,,Active registered subscriptions
+2022-03-31,T-Kash,,8349,169237668,637117,,84936063,,,Active registered subscriptions
+2022-09-30,Airtel Money,,,,,,,3.1,market share chart,Subscriptions (share chart)
+2022-09-30,M-Pesa,,,,,,,96.8,market share chart,Subscriptions (share chart)
+2022-09-30,T-Kash,,,,,,,0.1,market share chart,Subscriptions (share chart)
+2023-03-31,Airtel Money,,,,,,,3.4,market share chart,Subscriptions (share chart)
+2023-03-31,M-Pesa,,,,,,,96.5,market share chart,Subscriptions (share chart)
+2023-03-31,T-Kash,,,,,,,0.1,market share chart,Subscriptions (share chart)
+2023-06-30,M-Pesa,,,,,,,97.1,market share chart,Subscriptions (share chart)
+2023-06-30,T-Kash,,,,,,,0.1,market share chart,Subscriptions (share chart)
+2023-09-30,Airtel Money,,,,,,,2.9,market share chart,Subscriptions (share chart)
+2023-09-30,M-Pesa,,,,,,,97,market share chart,Subscriptions (share chart)
+2023-09-30,T-Kash,,,,,,,0.1,market share chart,Subscriptions (share chart)
+2023-12-31,Airtel Money,,,,,,,2.9,market share chart,Subscriptions (share chart)
+2023-12-31,M-Pesa,,,,,,,97.1,market share chart,Subscriptions (share chart)
+2023-12-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2024-03-31,Airtel Money,,,,,,,5.1,market share chart,Subscriptions (share chart)
+2024-03-31,M-Pesa,,,,,,,94.9,market share chart,Subscriptions (share chart)
+2024-03-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2024-06-30,Airtel Money,,,,,,,6.6,market share chart,Subscriptions (share chart)
+2024-06-30,M-Pesa,,,,,,,93.4,market share chart,Subscriptions (share chart)
+2024-06-30,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2024-09-30,Airtel Money,,,,,,,7.6,market share chart,Subscriptions (share chart)
+2024-09-30,M-Pesa,,,,,,,92.3,market share chart,Subscriptions (share chart)
+2024-09-30,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2024-12-31,Airtel Money,,,,,,,8.9,market share chart,Subscriptions (share chart)
+2024-12-31,M-Pesa,,,,,,,91,market share chart,Subscriptions (share chart)
+2024-12-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2025-03-31,Airtel Money,,,,,,,9.1,market share chart,Subscriptions (share chart)
+2025-03-31,M-Pesa,,,,,,,90.8,market share chart,Subscriptions (share chart)
+2025-03-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2025-06-30,Airtel Money,,,,,,,9.1,market share chart,Subscriptions (share chart)
+2025-06-30,M-Pesa,,,,,,,90.9,market share chart,Subscriptions (share chart)
+2025-06-30,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2025-09-30,Airtel Money,,,,,,,10.3,market share chart,Subscriptions (share chart)
+2025-09-30,M-Pesa,,,,,,,89.7,market share chart,Subscriptions (share chart)
+2025-09-30,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2025-12-31,Airtel Money,,,,,,,11,market share chart,Subscriptions (share chart)
+2025-12-31,M-Pesa,,,,,,,89,market share chart,Subscriptions (share chart)
+2025-12-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2026-03-31,Airtel Money,,,,,,,10.9,market share chart,Subscriptions (share chart)
+2026-03-31,M-Pesa,,,,,,,89.1,market share chart,Subscriptions (share chart)
+2026-03-31,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
+2026-06-30,Airtel Money,,,,,,,11.1,market share chart,Subscriptions (share chart)
+2026-06-30,M-Pesa,,,,,,,88.8,market share chart,Subscriptions (share chart)
+2026-06-30,T-Kash,,,,,,,0,market share chart,Subscriptions (share chart)
